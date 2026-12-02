@@ -1,0 +1,10 @@
+# Secrets
+.env
+secrets/
+*.key
+*.pem
+
+# Donnees ecrites par les services
+donnees
+pki/
+sauvegardes/
